@@ -1,0 +1,26 @@
+/* my css - bootstrap is loaded first */
+body { background-color: #f2f2f2; color: #222; font-family: Arial, sans-serif; }
+.navbar { background-color: #222; }
+.navbar-brand { color: #fff !important; font-weight: bold; }
+.navbar .nav-link { color: #fff !important; }
+.navbar .nav-link:hover { text-decoration: underline; }
+.navbar .nav-link.active { font-weight: bold; text-decoration: underline; }
+.navbar-toggler { background-color: #fff; }
+.intro { background-color: #ddd; padding: 50px 20px; text-align: center; }
+h2 { margin-top: 30px; }
+.item-card img { height: 220px; object-fit: contain; background-color: #fff; padding: 8px; }
+.price { font-weight: bold; font-size: 18px; }
+.badge-cond { background-color: #555; color: #fff; padding: 2px 6px; font-size: 13px; }
+/* change the green bootstrap buttons to black */
+.btn-success { background-color: #222; border-color: #222; }
+.btn-success:hover { background-color: #555; border-color: #555; }
+.btn-outline-success { color: #222; border-color: #222; }
+.btn-outline-success:hover { background-color: #222; border-color: #222; }
+.bar { background-color: #222; height: 28px; }
+.bar-row { margin-bottom: 10px; }
+.tip-box { background-color: #fff; border: 1px solid #999; padding: 12px; margin-bottom: 15px; }
+.event-date { background-color: #222; color: #fff; padding: 8px; text-align: center; min-width: 80px; height: fit-content; }
+.alert-success { background-color: #fff; border: 1px solid #222; color: #222; }
+footer { background-color: #222; color: #fff; padding: 20px; margin-top: 40px; text-align: center; }
+footer a { color: #fff; }
+a:focus, button:focus, input:focus, select:focus, textarea:focus { outline: 3px solid #ffbf00; }
